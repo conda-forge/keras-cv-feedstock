@@ -1,5 +1,5 @@
 {% set name = "keras-cv" %}
-{% set version = "0.9.0" %}
+{% set version = "0.9.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,12 +7,12 @@ package:
 
 source:
   url: https://github.com/keras-team/keras-cv/archive/refs/tags/v{{ version }}.tar.gz
-  sha256: c6fdbb020f8d43b6ed4bd61b034b0054ee42b0eb2cbb111962b3bd849b3209ab
+  sha256: 89986ffae619ef9d2db9fa7802012d1185983245415927b563ab6718d6b90ebf
 
 build:
   noarch: python
   script: {{ PYTHON }} -m pip install . -vv
-  number: 1
+  number: 0
 
 requirements:
   host:
